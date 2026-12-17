@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Client Portal for Freelancers: What You Actually Need">
+  <rect width="1200" height="630" fill="#0C1F1C"/>
+  <circle cx="1000" cy="150" r="70" fill="none" stroke="#5EEAD4" stroke-opacity="0.39" stroke-width="2"/><circle cx="1000" cy="150" r="140" fill="none" stroke="#5EEAD4" stroke-opacity="0.33" stroke-width="2"/><circle cx="1000" cy="150" r="210" fill="none" stroke="#5EEAD4" stroke-opacity="0.27" stroke-width="2"/><circle cx="1000" cy="150" r="280" fill="none" stroke="#5EEAD4" stroke-opacity="0.21000000000000002" stroke-width="2"/><circle cx="1000" cy="150" r="350" fill="none" stroke="#5EEAD4" stroke-opacity="0.15000000000000002" stroke-width="2"/><circle cx="1000" cy="150" r="14" fill="#5EEAD4"/>
+  <text x="80" y="112" fill="#5EEAD4" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="20" letter-spacing="4">QUIET LEVERAGE</text>
+  <text x="80" y="260" fill="#E6FBF4" font-family="Georgia, 'Times New Roman', serif" font-size="74" font-weight="700"><tspan x="80" dy="0">Client Portal for</tspan><tspan x="80" dy="84">Freelancers</tspan></text>
+  <text x="80" y="434" fill="#E6FBF4" fill-opacity="0.62" font-family="ui-sans-serif, system-ui, sans-serif" font-size="26">What you need, what to skip</text>
+  <rect x="80" y="540" width="120" height="4" fill="#5EEAD4"/>
+</svg>
