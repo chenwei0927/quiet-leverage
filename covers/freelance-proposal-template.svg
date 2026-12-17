@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Freelance Proposal Template: 7 Sections That Close the Deal">
+  <rect width="1200" height="630" fill="#111827"/>
+  <path d="M 700 80 H 880 V 120 H 1160" fill="none" stroke="#818CF8" stroke-opacity="0.35" stroke-width="2"/><circle cx="880" cy="100" r="4" fill="#818CF8"/><path d="M 700 170 H 910 V 210 H 1160" fill="none" stroke="#818CF8" stroke-opacity="0.35" stroke-width="2"/><circle cx="910" cy="190" r="4" fill="#818CF8"/><path d="M 700 260 H 940 V 300 H 1160" fill="none" stroke="#818CF8" stroke-opacity="0.35" stroke-width="2"/><circle cx="940" cy="280" r="4" fill="#818CF8"/><path d="M 700 350 H 970 V 390 H 1160" fill="none" stroke="#818CF8" stroke-opacity="0.35" stroke-width="2"/><circle cx="970" cy="370" r="4" fill="#818CF8"/><path d="M 700 440 H 1000 V 480 H 1160" fill="none" stroke="#818CF8" stroke-opacity="0.35" stroke-width="2"/><circle cx="1000" cy="460" r="4" fill="#818CF8"/><path d="M 700 530 H 1030 V 570 H 1160" fill="none" stroke="#818CF8" stroke-opacity="0.35" stroke-width="2"/><circle cx="1030" cy="550" r="4" fill="#818CF8"/>
+  <text x="80" y="112" fill="#818CF8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="20" letter-spacing="4">QUIET LEVERAGE</text>
+  <text x="80" y="260" fill="#EEF2FF" font-family="Georgia, 'Times New Roman', serif" font-size="74" font-weight="700"><tspan x="80" dy="0">Freelance</tspan><tspan x="80" dy="84">Proposal Template</tspan></text>
+  <text x="80" y="434" fill="#EEF2FF" fill-opacity="0.62" font-family="ui-sans-serif, system-ui, sans-serif" font-size="26">Seven sections that close the deal</text>
+  <rect x="80" y="540" width="120" height="4" fill="#818CF8"/>
+</svg>

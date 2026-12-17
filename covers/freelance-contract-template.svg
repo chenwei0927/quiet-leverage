@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Freelance Contract Template: The 10 Clauses That Actually Protect You">
+  <rect width="1200" height="630" fill="#141018"/>
+  <rect x="760" y="430" width="28" height="90" rx="6" fill="#C084FC" fill-opacity="0.25"/><rect x="808" y="370" width="28" height="150" rx="6" fill="#C084FC" fill-opacity="0.45"/><rect x="856" y="290" width="28" height="230" rx="6" fill="#C084FC" fill-opacity="0.65"/><rect x="904" y="400" width="28" height="120" rx="6" fill="#C084FC" fill-opacity="0.25"/><rect x="952" y="220" width="28" height="300" rx="6" fill="#C084FC" fill-opacity="0.45"/><rect x="1000" y="330" width="28" height="190" rx="6" fill="#C084FC" fill-opacity="0.65"/><rect x="1048" y="260" width="28" height="260" rx="6" fill="#C084FC" fill-opacity="0.25"/><rect x="1096" y="380" width="28" height="140" rx="6" fill="#C084FC" fill-opacity="0.45"/>
+  <text x="80" y="112" fill="#C084FC" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="20" letter-spacing="4">QUIET LEVERAGE</text>
+  <text x="80" y="260" fill="#F4ECFF" font-family="Georgia, 'Times New Roman', serif" font-size="74" font-weight="700"><tspan x="80" dy="0">Freelance</tspan><tspan x="80" dy="84">Contract Template</tspan></text>
+  <text x="80" y="434" fill="#F4ECFF" fill-opacity="0.62" font-family="ui-sans-serif, system-ui, sans-serif" font-size="26">The ten clauses that actually matter</text>
+  <rect x="80" y="540" width="120" height="4" fill="#C084FC"/>
+</svg>
